@@ -1,0 +1,14 @@
+torch>=2.4.0
+diffusers>=0.35.2
+accelerate
+transformers>=4.57.1
+safetensors
+huggingface_hub
+einops
+numpy
+Pillow
+tqdm
+ftfy
+decord
+imageio
+imageio-ffmpeg

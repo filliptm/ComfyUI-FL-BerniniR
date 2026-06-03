@@ -1,0 +1,30 @@
+[project]
+name = "ComfyUI-FL-BerniniR"
+description = "Bernini-R omni video generation nodes for ComfyUI with modality-aware rendering, model loading, progress logs, and image/video outputs."
+version = "0.1.1"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4.0",
+    "diffusers>=0.35.2",
+    "accelerate",
+    "transformers>=4.57.1",
+    "safetensors",
+    "huggingface_hub",
+    "einops",
+    "numpy",
+    "Pillow",
+    "tqdm",
+    "ftfy",
+    "decord",
+    "imageio",
+    "imageio-ffmpeg",
+]
+
+[project.urls]
+Repository = "https://github.com/filliptm/ComfyUI-FL-BerniniR"
+
+[tool.comfy]
+PublisherId = "machinedelusions"
+DisplayName = "ComfyUI-FL-BerniniR"
+Icon = "https://avatars.githubusercontent.com/u/55672949"
